@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, minimum-scale=1.0, initial-scale=1, shrink-to-fit=no">
+    <link rel="shortcut icon" href="images/favicon.ico" type="image/x-icon">
+    <title>Comming soon</title> 
+
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+        :root {
+            --dark: #181a39;
+            --primary: #96bc3a;
+        }
+        * { margin: 0%;padding: 0%;box-sizing: border-box; }
+        html { font-size: 100%; }
+        body { font-family: Arial, sans-serif;background-color: #faf9ff;text-align: center; font-family: "Montserrat", serif;margin: 0%;padding: 0%;line-height: 1.3;position: relative; }
+        .logo { width: auto;height: 4rem; }
+        .container { max-width: 700px;width: 100%;padding: 0% 1.5rem; }
+        .heading { font-size: 48px;font-weight: 700;color: var(--primary);margin-top: 40px;margin-bottom: 20px; }
+        .heading span { font-size: 20px;font-weight: 500;color: #333;text-transform: uppercase; }
+        p { font-size: 20px;color: #7a7a7a;font-weight: 500;margin-bottom: 40px; }
+        .button { 
+            display: inline-flex;align-items: center;gap: 6px;font-size: 18px;font-weight: 700;background-color: var(--dark);
+            padding: 12px 40px 12px 16px;border-radius: 40px;text-decoration: none;color: #fff;transition: all .3s ease-in-out;
+        }
+        .button:hover { background-color: var(--primary); }
+        .button .icon { display: inline-flex;justify-content: center;align-items: center;width: 56px;height: 56px;border-radius: 50%;background-color: #fff;margin-right: 20px; }
+        .social__links {
+            display: flex;justify-content: center;align-items: center;gap: 12px;
+            position: absolute;bottom: 40px;left: 50%;transform: translateX(-50%);
+        }
+        .social__links a {
+            width: 48px;height: 48px;background-color: #ffffff91;border-radius: 50%;display: inline-flex;justify-content: center;align-items: center;
+            box-shadow: 0 0 8px 12px rgba(0, 0, 0, 0.025);transition: all .3s ease-in-out;
+        }
+        .social__links a svg path { fill: #c1c1c3; }
+        .social__links a:hover { background-color: var(--dark);box-shadow: 0 0 8px 12px rgba(0, 0, 0, 0.025); }
+        .social__links a:hover svg path { fill: #fff; }
+
+        @media (max-width: 768px) {
+            body { font-size: 16px; }
+            .heading { font-size: 28px; }
+            p { font-size: 16px; }
+            img.logo { height: 2.5rem; }
+            .button { font-size: 16px;padding-right: 20px; }
+            .button .icon { width: 40px;height: 40px;margin-right: 10px; }
+            .social__links { position: static;transform: none;margin-top: 70px; }
+        }
+    </style>
+</head>
+<body> 
+
+    <main style="min-height: 100vh;justify-content: center;align-items: center;display: flex;">
+        <div class="container">
+            <img 
+                src="images/logo.webp" 
+                class="logo" 
+                alt="Logo Name" 
+            >
+            <h1 class="heading">
+                <span style="display: block;">We're still</span>
+                Cooking Our website
+            </h1>
+            <p>We are going to launch our website very soon. Stay Tune.</p>
+            <a href="mailto:info@example.com" class="button" target="_blank">
+                <span class="icon">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"><g fill="none" stroke="var(--primary)" stroke-width="1.5"><rect width="18.5" height="17" x="2.682" y="3.5" rx="4"/><path stroke-linecap="round" stroke-linejoin="round" d="m2.729 7.59l7.205 4.13a3.96 3.96 0 0 0 3.975 0l7.225-4.13"/></g></svg>
+                </span>
+                <span>Notify Me</span>
+                <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24"><path fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m10 17l5-5l-5-5"/></svg>
+            </a>
+
+            <div class="social__links">
+                <a href="#" target="_blank" aria-label="Facebook Account">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="currentColor" class="bi bi-facebook" viewBox="0 0 16 16">
+                        <path d="M16 8.049c0-4.446-3.582-8.05-8-8.05C3.58 0-.002 3.603-.002 8.05c0 4.017 2.926 7.347 6.75 7.951v-5.625h-2.03V8.05H6.75V6.275c0-2.017 1.195-3.131 3.022-3.131.876 0 1.791.157 1.791.157v1.98h-1.009c-.993 0-1.303.621-1.303 1.258v1.51h2.218l-.354 2.326H9.25V16c3.824-.604 6.75-3.934 6.75-7.951z"/>
+                    </svg>
+                </a>
+                <a href="#" target="_blank" aria-label="Whatsapp Account">
+                    <svg xmlns="http://www.w3.org/2000/svg" height="1.5em" viewBox="0 0 448 512"><path d="M100.28 448H7.4V148.9h92.88zM53.79 108.1C24.09 108.1 0 83.5 0 53.8a53.79 53.79 0 0 1 107.58 0c0 29.7-24.1 54.3-53.79 54.3zM447.9 448h-92.68V302.4c0-34.7-.7-79.2-48.29-79.2-48.29 0-55.69 37.7-55.69 76.7V448h-92.78V148.9h89.08v40.8h1.3c12.4-23.5 42.69-48.3 87.88-48.3 94 0 111.28 61.9 111.28 142.3V448z"></path></svg>
+                </a> 
+                <a href="#" target="_blank" aria-label="Instagram Account">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="currentColor" class="bi bi-instagram" viewBox="0 0 16 16">
+                        <path d="M8 0C5.829 0 5.556.01 4.703.048 3.85.088 3.269.222 2.76.42a3.917 3.917 0 0 0-1.417.923A3.927 3.927 0 0 0 .42 2.76C.222 3.268.087 3.85.048 4.7.01 5.555 0 5.827 0 8.001c0 2.172.01 2.444.048 3.297.04.852.174 1.433.372 1.942.205.526.478.972.923 1.417.444.445.89.719 1.416.923.51.198 1.09.333 1.942.372C5.555 15.99 5.827 16 8 16s2.444-.01 3.298-.048c.851-.04 1.434-.174 1.943-.372a3.916 3.916 0 0 0 1.416-.923c.445-.445.718-.891.923-1.417.197-.509.332-1.09.372-1.942C15.99 10.445 16 10.173 16 8s-.01-2.445-.048-3.299c-.04-.851-.175-1.433-.372-1.941a3.926 3.926 0 0 0-.923-1.417A3.911 3.911 0 0 0 13.24.42c-.51-.198-1.092-.333-1.943-.372C10.443.01 10.172 0 7.998 0h.003zm-.717 1.442h.718c2.136 0 2.389.007 3.232.046.78.035 1.204.166 1.486.275.373.145.64.319.92.599.28.28.453.546.598.92.11.281.24.705.275 1.485.039.843.047 1.096.047 3.231s-.008 2.389-.047 3.232c-.035.78-.166 1.203-.275 1.485a2.47 2.47 0 0 1-.599.919c-.28.28-.546.453-.92.598-.28.11-.704.24-1.485.276-.843.038-1.096.047-3.232.047s-2.39-.009-3.233-.047c-.78-.036-1.203-.166-1.485-.276a2.478 2.478 0 0 1-.92-.598 2.48 2.48 0 0 1-.6-.92c-.109-.281-.24-.705-.275-1.485-.038-.843-.046-1.096-.046-3.233 0-2.136.008-2.388.046-3.231.036-.78.166-1.204.276-1.486.145-.373.319-.64.599-.92.28-.28.546-.453.92-.598.282-.11.705-.24 1.485-.276.738-.034 1.024-.044 2.515-.045v.002zm4.988 1.328a.96.96 0 1 0 0 1.92.96.96 0 0 0 0-1.92zm-4.27 1.122a4.109 4.109 0 1 0 0 8.217 4.109 4.109 0 0 0 0-8.217zm0 1.441a2.667 2.667 0 1 1 0 5.334 2.667 2.667 0 0 1 0-5.334z"/>
+                    </svg>
+                </a>
+            </div>
+        </div>
+    </main>
+</body>
+</html> 
